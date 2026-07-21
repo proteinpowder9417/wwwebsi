@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Home - The Fifth Street</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <link rel="icon" href="www.png" type="image/png">
+        <link rel="stylesheet" href="thefifthstreethome.css">
+        <link href="https://fonts.googleapis.com/css2?family=Inria+Sans&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="canonical" href="https://wwwebsi.com/thefifthstreethome" />
+    </head>
+    <body>
+        <header>
+            <h1>
+              THE FIFTH STREET
+            </h1>
+            <nav class="navforcomputer">
+                <ul>
+                    <li><a href="thefifthstreethome.html">Home</a></li>
+                    <li><a href="thefifthstreetcontact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <p class="open">≡</p>
+            <nav class="navforphone">
+                <p class="close">X</p>
+                <ul>
+                    <li><a href="thefifthstreethome.html">Home</a></li>
+                    <li><a href="thefifthstreetcontact.html">Contact</a></li>  
+                </ul>
+            </nav>
+        </header>
+        <div class="divofsection1">
+         <section class="section1">
+            <h3>WE SERVE DELICIOUS FOOD</h3>
+            <div class="buttons">
+                <button type="button" onclick="window.location.href='about.html';" class="button1">About us</button>
+               <button type="button" onclick="window.location.href='contact.html';" class="button2">Reserve</button> 
+            </div>
+         </section>
+        </div>
+        <section class="section2">
+            <div>
+                <h2>Inspired by Tradition,<br> Elevated by Passion</h2>
+                <p>
+                    In the heart of New York, The Fifth Street is place of community, <br>culture, and cuisine. 
+                    We're proud to serve our <br>neighbors with dishes that feel familiar and exciting.
+                </p>
+            </div>
+            <p class="yellowsquare"></p>
+        </section>
+        <section class="section3">
+            <div class="column">
+                <i class="fas fa-lightbulb icon"></i>
+                <h4>Recipes from the whole world</h4>
+                <p>Deneme, deneme, deneme</p>
+            </div>
+            <div class="column">
+                <i class="fas fa-utensils icon"></i>
+                <h4>Quick delivery</h4>
+                <p>Deneme, deneme, deneme</p>
+            </div>
+            <div class="column">
+                <i class="fas fa-concierge-bell icon"></i>
+                <h4>Luxury experience</h4>
+                <p>Deneme, deneme, deneme</p>
+            </div>
+        </section>
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <h3>The Fifth Street</h3>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                      <li><a href="thefifthstreethome.html">Home</a></li>
+                      <li><a href="thefifthstreetcontact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+
+
+        <script>
+            document.querySelector(".open").addEventListener("click", function(){
+            document.querySelector(".navforphone").classList.add("open");
+            });
+            document.querySelector(".close").addEventListener("click", function(){
+            document.querySelector(".navforphone").classList.remove("open");
+            });
+        </script>
+    </body>
+</html>

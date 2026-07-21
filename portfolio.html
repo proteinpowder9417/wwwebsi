@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="description">
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="portfolio.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Inria+Sans&display=swap" rel="stylesheet">
+        <link rel="canonical" href="https://wwwebsi.com/portfolio" />
+        <link rel="icon" href="www.png" type="image/png">
+        <title>Pricing - WWWebsi</title>
+    </head>
+    <body>
+        <header>
+            <h1>
+                WWWebsi
+            </h1>
+            <nav class="navforcomputer">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pricing.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <p class="open">≡</p>
+            <nav class="navforphone">
+                <p class="close">X</p>
+              <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pricing.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+              </ul>  
+            </nav>
+        </header>
+        <section class="section1">
+            <h2>Example Projects Showing My Skills</h2>
+            <h4>These are example projects I designed to show my web development skills. Use buttons to go to websites.</h4>
+        </section>
+        <section class="section2">
+             <div class="example">
+                <h3 class="examplewriting">DriveWise Driving School <br>(example website)</h3>
+                <button type="button" onclick="window.open('drivewise.html', '_blank', 'noopener,noreferrer')" class="button1">See website</button>
+            </div>
+            <div class="example">
+                <h3 class="examplewriting">The Fifth Street Restaurant <br>(example website)</h3>
+                <button type="button" onclick="window.open('thefifthstreethome.html', '_blank', 'noopener,noreferrer')" class="button1">See website</button>
+            </div>
+            <div class="example">
+                <h3 class="examplewriting">Coding Masterclass <br>(example website)</h3>
+                <button type="button" onclick="window.open('example2.html', '_blank', 'noopener,noreferrer')" class="button1">See website</button>
+            </div>
+        </section>
+        <section class="section3">
+            <h2>Interested in a website?</h2>
+            <button type="button" onclick="window.location.href='contact.html';" class="button2">Contact</button>
+        </section>
+        <footer class="footer">
+                        <div class="footer-container">
+                          <div class="footer-about">
+                              <h3>WWWebsi</h3>
+                              <p>Solutions for businesses</p>
+                          </div>
+                          <div class="footer-links">
+                              <h4>Quick Links</h4>
+                              <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="pricing.html">Services</a></li>
+                                <li><a href="portfolio.html">Portfolio</a></li>
+                                <li><a href="contact.html">Contact</a></li>
+                              </ul>
+                          </div>
+                          <div class="footer-contact">
+                              <h4>Contact</h4>
+                              <p>service@wwwebsi.com</p>
+                              <p>contact@wwwebsi.com</p>
+                          </div>
+                        </div>
+        </footer>
+
+        <script>
+            document.querySelector(".open").addEventListener("click", function(){
+            document.querySelector(".navforphone").classList.add("open");
+            });
+            document.querySelector(".close").addEventListener("click", function(){
+            document.querySelector(".navforphone").classList.remove("open");
+            });
+        </script>
+    </body>
+</html>

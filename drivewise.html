@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="description">
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="drivewise.css">
+        <link href="https://fonts.googleapis.com/css2?family=Inria+Sans&display=swap" rel="stylesheet">
+        <link rel="icon" href="www.png" type="image/png">
+        <link rel="canonical" href="https://wwwebsi.com/drivewise" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <title>DriveWise</title>
+    </head>
+    <body>
+        <header>
+            <h1>DriveWise</h1>
+            <nav class="navforlaptop">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#service">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav id="mobile-menu" class="navforphone hidden">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#service">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <section class="section1">
+            <video autoplay muted loop playsinline class="video">
+                <source src="video.mp4" type="video/mp4">
+                Your browser does not support video tag.
+            </video>
+
+            <div class="content">
+                <h1>Drive Smart with DriveWise</h1>
+                <p>Professional driving lessons for everyone.</p>
+                <button onclick="document.getElementById('about').scrollIntoView({ behavior: 'smooth' });" class="button1">Learn More</button>
+            </div>
+        </section>
+        <section id="about" class="about">
+            <h2>About Us</h2>
+            <p>
+                At DriveWise, we believe learning to drive is more than passing a test — it's 
+                about gaining confidence, awareness, and responsibility on the road. Our mission 
+                is to help every student become a safe, skilled, and smart driver.
+            </p>
+            <p>
+                Founded by experienced driving instructors, DriveWise combines modern teaching 
+                methods with real-world driving experience. Whether you're a beginner or looking 
+                to improve your driving skills, we tailor each lesson to your pace and comfort 
+                level.
+            </p>
+            <p>
+                Our vehicles are equipped with the latest technology, and our certified 
+                instructors ensure a calm and supportive learning environment. From theory to 
+                practical lessons, we guide you step by step toward becoming a confident driver.
+            </p>
+            <p>
+                At DriveWise, your safety and success are our priorities.
+            </p>
+            <h3>
+                <b class="DriveWise">Drive smart. Drive safe. DriveWise</b>
+            </h3>
+        </section>
+        <hr>
+        <section id="service" class="section3">
+            <section class="service">
+                <div class="slides">
+                    <div class="slide active">
+                        <img src="carphoto.jpg" alt="Car" />
+                        <h2>Professional Driving <br>Lessons</h2>
+                        <p>
+                            Based on safety, confidence, and skill, <br>
+                            our instructors prepare tailored plan for you.
+                        </p>
+                        <button type="button" onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });" class="button2">Contact</button>
+                    </div>
+                    <div class="slide">
+                        <img src="youngoldphoto.jpg" alt="Car" />
+                        <h2>Driving Lessons <br>for All Ages</h2>
+                        <p>
+                            Whether you're a teen or an adult, <br>
+                            we have flexible scheduling to fit your needs.
+                        </p>
+                        <button type="button" onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });" class="button2">Contact</button>
+                    </div>
+                    <div class="slide">
+                        <img src="truckdriving.jpg" alt="Car" />
+                        <h2>Commercial Lessons</h2>
+                        <p>
+                            Get the training you need for your <br>
+                            commercial driving with our expert instructors.
+                        </p>
+                        <button type="button" onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });" class="button2">Contact</button>
+                    </div>
+                </div>
+                <button class="previous">&#8592;</button>
+                <button class="next">&#8594;</button>
+            </section>
+        </section>
+        <hr>
+        <section class="section4" id="contact">
+            <h2>Contact Us</h2>
+            <p>
+              Ready to start your driving journey? <br>
+              Contact us today to schedule your first lesson or ask any questions you have.
+            </p>
+            <section class="formsection">
+                <form id="contactForm" action="https://formsubmit.co/wwwebsi9417@gmail.com" method="POST">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://www.wwwebsi.com/send.html">
+
+                    <label for="name">Name</label>
+                    <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                    />
+
+                    <label for="email">Email</label>
+                    <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Write an email"
+                    required
+                    />
+
+                    <label for="message">Message</label>
+                    <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Write your message here"
+                    rows="5"
+                    required
+                    ></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+            </section>
+        </section>
+        <footer class="footer">
+                <div class="footer-container">
+                  <div class="footer-about">
+                      <h3>DriveWise</h3>
+                      <p>Drive smart. Drive safe.</p>
+                  </div>
+                  <div class="footer-links">
+                      <h4>Quick Links</h4>
+                      <ul>
+                         <li><a href="#">Home</a></li>
+                         <li><a href="#service">Services</a></li>
+                         <li><a href="#contact">Contact</a></li>
+                      </ul>
+                  </div>
+                  <div class="footer-contact">
+                      <h4>Contact</h4>
+                      <p>example@example.com</p>
+                  </div>
+                </div>
+        </footer>
+        
+
+
+
+
+
+        <script>
+            const menuToggle = document.getElementById('menu-toggle');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = menuToggle.querySelector('i');
+
+            menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.classList.remove('fa-times');
+                menuIcon.classList.add('fa-bars');
+            } else {
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-times');
+            }
+            });
+        </script>
+        <script>
+            const slides = document.querySelectorAll('.slide');
+            const nextBtn = document.querySelector('.next');
+            const previousBtn = document.querySelector('.previous');
+
+            let currentIndex = 0;
+
+            function showSlide(index) {
+            const slidesContainer = document.querySelector('.slides');
+            if(index < 0) index = slides.length - 1;
+            if(index >= slides.length) index = 0;
+            currentIndex = index;
+            slidesContainer.style.transform = `translateX(-${currentIndex * 100}%)`;
+            }
+
+            nextBtn.addEventListener('click', () => showSlide(currentIndex + 1));
+            previousBtn.addEventListener('click', () => showSlide(currentIndex - 1));
+
+            setInterval(() => showSlide(currentIndex + 1), 7000);
+        </script>
+    </body>
+</html>

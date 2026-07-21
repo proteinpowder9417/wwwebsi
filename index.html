@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="description">
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="home.css">
+        <link href="https://fonts.googleapis.com/css2?family=Inria+Sans&display=swap" rel="stylesheet">
+        <link rel="icon" href="www.png" type="image/png">
+        <link rel="canonical" href="https://wwwebsi.com/" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Home - WWWebsi</title>
+    </head>
+    <body>
+        <header>
+            <h1>
+              WWWebsi
+            </h1>
+            <nav class="navforcomputer">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pricing.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <p class="open">≡</p>
+            <nav class="navforphone">
+                <p class="close">X</p>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pricing.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>  
+                </ul>
+            </nav>
+        </header>
+        <div class="divofsection1">
+         <section class="section1">
+            <h2>I Build High-Quality Websites for Businesses</h2>
+            <button type="button" onclick="window.location.href='contact.html';" class="button1">Let's talk!</button>
+         </section>
+         <img src="html1.png" alt="photo">
+        </div>
+        <section class="section2">
+            <h2 class="about">About</h2>
+            <div class="divofsection2">
+                <img src="photo.png" alt="photo">
+              <div>
+                <p>
+                  I'm Shahin, a freelance web developer specializing in fast, modern, and professional websites. 
+                  Every project is built to match your goals, with clean, responsive design and 
+                  smooth functionality. I work closely with clients to turn ideas into digital 
+                  solutions, ensuring each website is visually appealing and easy to use.
+                </p>
+                <h2><a href="">See my portfolio</a></h2>
+              </div>
+            </div>
+        </section>
+        <section class="section3">
+            <h3 style="text-align: center; color:#FF9A00; font-size: 32px;">Services</h3>
+            <section class="section31">
+                <div class="line">
+                    <h2>💻</h2>
+                    <h4>Fast, Responsive Websites</h4>
+                    <p>
+                       Build websites that look great and perform smoothly 
+                       on all devices. Each website is carefully designed to 
+                       match your goals and built with clean and modern code.
+                    </p>
+                    <h5>Services include:</h5>
+                    <ul>
+                        <li>Responsive design for mobile and laptops</li>
+                        <li>Optimized for speed and smooth performance</li>
+                        <li>Clean and and modern designs using HTML and CSS</li>
+                        <li>Easy-to-update websites for small businesses or personal brands</li>
+                    </ul>
+                    <button type="button" onclick="window.location.href='contact.html';" class="button21">Contact</button>
+                </div>
+                <div class="line">
+                    <h2>🎨</h2>
+                    <h4>Clean and Modern Graphic Design (Coming soon)</h4>
+                    <p>
+                        Professional designs for reflecting your brand identity with clarity and style. 
+                        From logos to social media, each design is designed to look modern and visually appealing. 
+                    </p>
+                    <h5>Services include:</h5>
+                    <ul>
+                        <li>Logo designs</li>
+                        <li>Banners</li>
+                        <li>Business cards</li>
+                        <li>Social media</li>
+                    </ul>
+                    <button type="button" onclick="window.location.href='contact.html';" class="button22">Contact</button>
+                </div>
+                <div>
+                    <h2>📈</h2>
+                    <h4>SEO That Gets You Found (Coming soon)</h4>
+                    <p>
+                        Make your website visible to search engines and attract more visitors. 
+                        Effective SEO strategies that boost results.
+                    </p>
+                    <h5>Services include:</h5>
+                    <ul>
+                        <li>Meta tags</li>
+                        <li>Speed fix</li>
+                        <li>Keywords</li>
+                    </ul>
+                    <button type="button" onclick="window.location.href='contact.html';" class="button23">Contact</button>
+                </div>
+            </section>
+        </section>
+        <section class="section5">
+            <h2>
+                Ready to get your business online?
+                <br>Let's build something great together.
+            </h2>
+            <button type="button" onclick="window.location.href='contact.html';" class="button5">Let's talk!</button>
+        </section>
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <h3>WWWebsi</h3>
+                    <p>Solutions for small businesses</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                      <li><a href="index.html">Home</a></li>
+                      <li><a href="pricing.html">Services</a></li>
+                      <li><a href="portfolio.html">Portfolio</a></li>
+                      <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>service@wwwebsi.com</p>
+                    <p>contact@wwwebsi.com</p>
+                </div>
+            </div>
+        </footer>
+
+        <script>
+            document.querySelector(".open").addEventListener("click", function(){
+            document.querySelector(".navforphone").classList.add("open");
+            });
+            document.querySelector(".close").addEventListener("click", function(){
+            document.querySelector(".navforphone").classList.remove("open");
+            });
+        </script>
+    </body>
+</html>

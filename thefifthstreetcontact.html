@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Contact - The Fifth Street</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <link rel="icon" href="www.png" type="image/png">
+        <link rel="stylesheet" href="thefifthstreetcontact.css">
+        <link href="https://fonts.googleapis.com/css2?family=Inria+Sans&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="canonical" href="https://wwwebsi.com/thefifthstreetcontact" />
+    </head>
+    <body>
+        <header>
+            <h1>
+              THE FIFTH STREET
+            </h1>
+            <nav class="navforcomputer">
+                <ul>
+                    <li><a href="thefifthstreethome.html">Home</a></li>
+                    <li><a href="thefifthstreetcontact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <p class="open">≡</p>
+            <nav class="navforphone">
+                <p class="close">X</p>
+                <ul>
+                    <li><a href="thefifthstreethome.html">Home</a></li>
+                    <li><a href="thefifthstreetcontact.html">Contact</a></li>  
+                </ul>
+            </nav>
+        </header>
+        <div class="divofsection1">
+         <section class="section1">
+            <h2>CONTACT US</h2>
+            <div class="icon-container">
+               <i class="fas fa-phone icon"></i>
+            </div>
+         </section>
+        </div>
+        <section class="contact">
+          <p>Phone:+1234567890</p>
+          <p>Email:example@example.com</p>
+        </section>
+        <hr>
+        <section class="form">
+          <h3>Fill this form below to contact us</h3>
+          <form id="contactForm" action="https://formsubmit.co/wwwebsi9417@gmail.com" method="POST">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" value="https://www.wwwebsi.com/send.html">
+
+            <label for="name">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter your name"
+              required
+            />
+
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Write an email"
+              required
+            />
+
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Write your message here"
+              rows="5"
+              required
+            ></textarea>
+
+            <button type="submit">Send</button>
+          </form>
+        </section>
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <h3>The Fifth Street</h3>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                      <li><a href="thefifthstreethome.html">Home</a></li>
+                      <li><a href="thefifthstreetcontact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+        
+        <script>
+            document.querySelector(".open").addEventListener("click", function(){
+            document.querySelector(".navforphone").classList.add("open");
+            });
+            document.querySelector(".close").addEventListener("click", function(){
+            document.querySelector(".navforphone").classList.remove("open");
+            });
+        </script>
+    </body>
+</html>
